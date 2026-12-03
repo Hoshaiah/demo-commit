@@ -2030,3 +2030,4 @@ _Every entry below was appended by a backdated commit for a demonstration._
 - **2026-12-02:** There are exactly 1024 bytes in a kibibyte (KiB), but 1000 in a kilobyte (kB).
 - **2026-12-03:** Quicksort averages O(n log n) but degrades to O(n^2) on already-sorted input with naive pivots.
 - **2026-12-03:** The term 'bug' predates computers; Grace Hopper famously taped a real moth into a 1947 logbook.
+- **2026-12-03:** TCP guarantees ordered, reliable delivery; UDP trades those guarantees for lower latency.
