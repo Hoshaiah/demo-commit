@@ -2047,3 +2047,4 @@ _Every entry below was appended by a backdated commit for a demonstration._
 - **2026-12-06:** A hash table gives average O(1) lookup, but worst-case O(n) when every key collides.
 - **2026-12-07:** Deadlock needs four conditions at once: mutual exclusion, hold-and-wait, no preemption, circular wait.
 - **2026-12-07:** Deadlock needs four conditions at once: mutual exclusion, hold-and-wait, no preemption, circular wait.
+- **2026-12-07:** Deadlock needs four conditions at once: mutual exclusion, hold-and-wait, no preemption, circular wait.
