@@ -2070,3 +2070,4 @@ _Every entry below was appended by a backdated commit for a demonstration._
 - **2026-12-11:** Caches exploit locality of reference — recently/nearby-accessed data is likely to be used again.
 - **2026-12-11:** Floating-point can't represent 0.1 exactly, which is why 0.1 + 0.2 != 0.3 in most languages.
 - **2026-12-12:** A balanced binary tree keeps height ~log n, which is what keeps its operations fast.
+- **2026-12-12:** Floating-point can't represent 0.1 exactly, which is why 0.1 + 0.2 != 0.3 in most languages.
