@@ -2084,3 +2084,4 @@ _Every entry below was appended by a backdated commit for a demonstration._
 - **2026-12-15:** ASCII uses 7 bits (128 values); UTF-8 extends this to all of Unicode while staying ASCII-compatible.
 - **2026-12-15:** Binary search runs in O(log n) time but requires the input to be sorted first.
 - **2026-12-15:** The term 'bug' predates computers; Grace Hopper famously taped a real moth into a 1947 logbook.
+- **2026-12-15:** Deadlock needs four conditions at once: mutual exclusion, hold-and-wait, no preemption, circular wait.
