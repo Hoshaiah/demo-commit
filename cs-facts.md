@@ -2099,3 +2099,4 @@ _Every entry below was appended by a backdated commit for a demonstration._
 - **2026-12-18:** Binary search runs in O(log n) time but requires the input to be sorted first.
 - **2026-12-18:** Deadlock needs four conditions at once: mutual exclusion, hold-and-wait, no preemption, circular wait.
 - **2026-12-18:** TCP guarantees ordered, reliable delivery; UDP trades those guarantees for lower latency.
+- **2026-12-18:** TCP guarantees ordered, reliable delivery; UDP trades those guarantees for lower latency.
