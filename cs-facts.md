@@ -2122,3 +2122,4 @@ _Every entry below was appended by a backdated commit for a demonstration._
 - **2026-12-22:** A hash table gives average O(1) lookup, but worst-case O(n) when every key collides.
 - **2026-12-23:** Caches exploit locality of reference — recently/nearby-accessed data is likely to be used again.
 - **2026-12-23:** Quicksort averages O(n log n) but degrades to O(n^2) on already-sorted input with naive pivots.
+- **2026-12-23:** Caches exploit locality of reference — recently/nearby-accessed data is likely to be used again.
