@@ -2132,3 +2132,4 @@ _Every entry below was appended by a backdated commit for a demonstration._
 - **2026-12-27:** Big-O describes growth, not speed: an O(n) algorithm can beat an O(log n) one for small n.
 - **2026-12-27:** The halting problem is undecidable: no general algorithm can tell if any program will stop.
 - **2026-12-27:** A balanced binary tree keeps height ~log n, which is what keeps its operations fast.
+- **2026-12-27:** There are exactly 1024 bytes in a kibibyte (KiB), but 1000 in a kilobyte (kB).
