@@ -2128,3 +2128,4 @@ _Every entry below was appended by a backdated commit for a demonstration._
 - **2026-12-25:** A balanced binary tree keeps height ~log n, which is what keeps its operations fast.
 - **2026-12-26:** The halting problem is undecidable: no general algorithm can tell if any program will stop.
 - **2026-12-26:** Deadlock needs four conditions at once: mutual exclusion, hold-and-wait, no preemption, circular wait.
+- **2026-12-27:** TCP guarantees ordered, reliable delivery; UDP trades those guarantees for lower latency.
