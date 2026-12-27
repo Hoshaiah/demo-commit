@@ -2130,3 +2130,4 @@ _Every entry below was appended by a backdated commit for a demonstration._
 - **2026-12-26:** Deadlock needs four conditions at once: mutual exclusion, hold-and-wait, no preemption, circular wait.
 - **2026-12-27:** TCP guarantees ordered, reliable delivery; UDP trades those guarantees for lower latency.
 - **2026-12-27:** Big-O describes growth, not speed: an O(n) algorithm can beat an O(log n) one for small n.
+- **2026-12-27:** The halting problem is undecidable: no general algorithm can tell if any program will stop.
