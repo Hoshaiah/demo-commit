@@ -2162,3 +2162,4 @@ _Every entry below was appended by a backdated commit for a demonstration._
 - **2027-01-02:** The term 'bug' predates computers; Grace Hopper famously taped a real moth into a 1947 logbook.
 - **2027-01-02:** Caches exploit locality of reference — recently/nearby-accessed data is likely to be used again.
 - **2027-01-02:** Binary search runs in O(log n) time but requires the input to be sorted first.
+- **2027-01-02:** Deadlock needs four conditions at once: mutual exclusion, hold-and-wait, no preemption, circular wait.
